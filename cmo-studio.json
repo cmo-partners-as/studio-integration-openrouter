@@ -1,0 +1,60 @@
+{
+  "name": "OpenRouter chat completions with model fallback",
+  "description": "Call any model through OpenRouter's OpenAI-compatible API, stream the answer and fall back to other models. Node.js, no deps.",
+  "runtime": "node",
+  "size": "small",
+  "database": false,
+  "mail": false,
+  "category": "AI agents",
+  "author": "mhemrwq7",
+  "env": [
+    {
+      "name": "OPENROUTER_API_KEY",
+      "description": "Your OpenRouter API key. Create it at https://openrouter.ai/keys.",
+      "secret": true
+    },
+    {
+      "name": "OPENROUTER_MODEL",
+      "description": "Model id from https://openrouter.ai/models, e.g. anthropic/claude-haiku-5.5.",
+      "secret": false
+    },
+    {
+      "name": "OPENROUTER_FALLBACK_MODELS",
+      "description": "Optional. Comma-separated model ids OpenRouter tries in order if the first fails.",
+      "secret": false
+    },
+    {
+      "name": "ACCESS_TOKEN",
+      "description": "Made for you at the deploy: a random token that protects POST /api/chat. Send it as Authorization: Bearer <token>. Keep it private.",
+      "secret": true,
+      "generate": true
+    },
+    {
+      "name": "SYSTEM_PROMPT",
+      "description": "Optional. Instructions sent with every request, e.g. You answer in one short paragraph.",
+      "secret": false
+    }
+  ],
+  "asks": [
+    "Set my OpenRouter key and deploy this",
+    "Switch OPENROUTER_MODEL to a cheaper model",
+    "Add backup models to the fallback list"
+  ],
+  "seo": {
+    "audience_problem": "For developers who want to try or mix AI models without a separate account for each provider. A small Node.js service on OpenRouter's OpenAI-compatible API with streaming, model fallback and a protected endpoint.",
+    "use_cases": [
+      "Switch models by changing one variable",
+      "Use a cheap model for bulk work and a stronger one for the rest",
+      "Keep answering when one provider is down by listing backup models",
+      "Stream answers from many providers into one web page"
+    ],
+    "search_phrases": [
+      "openrouter node example",
+      "openrouter chat completions",
+      "openrouter model fallback",
+      "openrouter streaming example",
+      "openai compatible api node"
+    ],
+    "limitations": "Chat completions only. No tools, no images, no conversation storage."
+  }
+}

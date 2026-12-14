@@ -1,0 +1,16 @@
+{
+  "slug": "openrouter",
+  "name": "OpenRouter chat completions with model fallback",
+  "category": "ai",
+  "summary": "Call any model through OpenRouter's OpenAI-compatible API, stream the answer and fall back to other models. Node.js, no deps.",
+  "usedIn": [
+    "NorTender"
+  ],
+  "language": "Node.js",
+  "needs": [
+    "OPENROUTER_API_KEY",
+    "OPENROUTER_MODEL",
+    "ACCESS_TOKEN"
+  ],
+  "deployable": true
+}
